@@ -28,7 +28,7 @@ Common issues and solutions for Cliparino.
 1. Check internet connection
 2. Verify Twitch Client ID is correct
 3. Re-authenticate: Right-click tray > **Login to Twitch**
-4. Verify redirect URI matches: `http://localhost:5290/auth/callback`
+4. Verify redirect URI matches: `https://localhost:5290/auth/callback`
 5. Check Twitch service status: [status.twitch.tv](https://status.twitch.tv)
 
 ### "EventSub connection failed, falling back to IRC"
@@ -119,7 +119,7 @@ This is normal failover behavior. Cliparino automatically uses IRC when EventSub
 ### "OAuth redirect fails"
 
 **Solutions:**
-1. Verify redirect URI in Twitch app: `http://localhost:5290/auth/callback`
+1. Verify redirect URI in Twitch app: `https://localhost:5290/auth/callback`
 2. Check Cliparino is running during OAuth
 3. Clear browser cache and cookies
 4. Try a different browser

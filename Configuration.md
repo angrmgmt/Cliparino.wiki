@@ -19,7 +19,7 @@ The full configuration file with all options:
 {
   "Twitch": {
     "ClientId": "YOUR_CLIENT_ID_HERE",
-    "RedirectUri": "http://localhost:5290/auth/callback"
+    "RedirectUri": "https://localhost:5290/auth/callback"
   },
   "OBS": {
     "Host": "localhost",
@@ -99,7 +99,7 @@ The full configuration file with all options:
 **Getting a Client ID:**
 1. Go to [Twitch Developer Console](https://dev.twitch.tv/console/apps)
 2. Create a new application
-3. Set OAuth Redirect URL to `http://localhost:5290/auth/callback`
+3. Set OAuth Redirect URL to `https://localhost:5290/auth/callback`
 4. Copy the Client ID
 
 ### OBS

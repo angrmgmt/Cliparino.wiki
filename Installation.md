@@ -38,8 +38,8 @@ Before using Cliparino, you need a Twitch application:
 2. Click **Register Your Application**
 3. Fill in:
    - **Name**: Cliparino (or any unique name)
-   - **OAuth Redirect URLs**: `http://localhost:5290/auth/callback`
-   - **Category**: Broadcasting Suite
+   - **OAuth Redirect URLs**: `https://localhost:5290/auth/callback`
+   - **Category**: Application Integration
 4. Click **Create**
 5. Copy the **Client ID**
 
@@ -47,8 +47,9 @@ Before using Cliparino, you need a Twitch application:
 
 1. Right-click the Cliparino tray icon
 2. Select **Settings**
-3. Enter your **Twitch Client ID**
-4. Click **Save**
+3. Open `appsettings.json`
+4. Replace `YOUR_CLIENT_ID_HERE` with your **Twitch Client ID**
+5. Save and restart Cliparino
 
 ### 3. Authenticate with Twitch
 
