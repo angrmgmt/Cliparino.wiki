@@ -15,10 +15,8 @@ Welcome to the Cliparino wiki! Cliparino is a standalone Twitch clip player for 
 
 1. **Download** the latest installer from [Releases](https://github.com/angrmgmt/Cliparino/releases)
 2. **Install** Cliparino using the setup wizard
-3. **Configure** your Twitch Client ID in settings
-4. **Authenticate** with Twitch via the login prompt
-5. **Connect** to OBS Studio (must have obs-websocket enabled)
-6. **Use** `!watch <clip-url>` in chat to play clips
+3. **Connect** to OBS Studio (must have obs-websocket enabled)
+4. **Use** `!watch <clip-url>` in chat to play clips
 
 ## Documentation
 

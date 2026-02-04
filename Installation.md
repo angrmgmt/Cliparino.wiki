@@ -28,48 +28,6 @@ The installer file is named `Cliparino-X.Y.Z-Setup.exe` where X.Y.Z is the versi
    - Click Install to copy files
    - Optionally launch Cliparino when finished
 
-## First Run Setup
-
-### 1. Twitch Application Setup
-
-Before using Cliparino, you need a Twitch application:
-
-1. Go to [Twitch Developer Console](https://dev.twitch.tv/console/apps)
-2. Click **Register Your Application**
-3. Fill in:
-   - **Name**: Cliparino (or any unique name)
-   - **OAuth Redirect URLs**: `https://localhost:5290/auth/callback`
-   - **Category**: Application Integration
-4. Click **Create**
-5. Copy the **Client ID**
-
-### 2. Configure Cliparino
-
-1. Right-click the Cliparino tray icon
-2. Select **Settings**
-3. Open `appsettings.json`
-4. Replace `YOUR_CLIENT_ID_HERE` with your **Twitch Client ID**
-5. Save and restart Cliparino
-
-### 3. Authenticate with Twitch
-
-1. Right-click the tray icon
-2. Select **Login to Twitch**
-3. A browser window opens
-4. Authorize Cliparino to access your account
-5. You'll be redirected back to Cliparino
-
-### 4. Connect to OBS
-
-1. Open OBS Studio
-2. Go to **Tools > WebSocket Server Settings**
-3. Enable the WebSocket server
-4. Note the port (default: 4455) and password
-5. In Cliparino settings, enter:
-   - **OBS Host**: localhost
-   - **OBS Port**: 4455
-   - **OBS Password**: (if set)
-
 ## Verification
 
 After setup, verify everything works:
@@ -95,17 +53,6 @@ To upgrade Cliparino:
 1. Download the new installer
 2. Run the installer - it will detect the existing installation
 3. Your settings (appsettings.json) will be preserved
-
-## Portable Installation
-
-For a portable installation without running the installer:
-
-1. Download the source or build manually
-2. Run `dotnet publish -c Release -r win-x64 --self-contained`
-3. Copy the `publish` folder to your desired location
-4. Create `appsettings.json` with your configuration
-
-See [Development](Development) for build instructions.
 
 ---
 

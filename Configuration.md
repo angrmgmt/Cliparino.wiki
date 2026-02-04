@@ -7,7 +7,6 @@ Cliparino is configured via `appsettings.json` in the installation directory and
 Right-click the system tray icon and select **Settings** to open the configuration form.
 
 The form provides a GUI for common settings:
-- Twitch Client ID
 - OBS connection settings
 - Scene and source names
 
@@ -94,13 +93,7 @@ The full configuration file with all options:
 | Key | Type | Description |
 |-----|------|-------------|
 | `ClientId` | string | Your Twitch application Client ID |
-| `RedirectUri` | string | OAuth redirect URL (must match Twitch app settings) |
-
-**Getting a Client ID:**
-1. Go to [Twitch Developer Console](https://dev.twitch.tv/console/apps)
-2. Create a new application
-3. Set OAuth Redirect URL to `https://localhost:5290/auth/callback`
-4. Copy the Client ID
+| `RedirectUri` | string | OAuth redirect URL |
 
 ### OBS
 

@@ -17,34 +17,6 @@ Cliparino integrates with OBS Studio via the obs-websocket protocol to display c
    - **Server Password**: Optional but recommended
 5. Click **Apply**
 
-## Configure Cliparino
-
-In `appsettings.json` or the Settings form:
-
-```json
-{
-  "OBS": {
-    "Host": "localhost",
-    "Port": "4455",
-    "Password": "your-password-here",
-    "SceneName": "Cliparino",
-    "SourceName": "CliparinoPlayer",
-    "Width": "1920",
-    "Height": "1080"
-  }
-}
-```
-
-| Setting | Description |
-|---------|-------------|
-| Host | OBS computer hostname (localhost if same machine) |
-| Port | WebSocket port (default 4455) |
-| Password | WebSocket password (leave empty if none) |
-| SceneName | Scene Cliparino will create/manage |
-| SourceName | Browser source name for the clip player |
-| Width | Browser source width |
-| Height | Browser source height |
-
 ## Automatic Scene Setup
 
 When Cliparino connects to OBS, it automatically:
